@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dopiz
 
-**Automation & Test Engineer** who loves building tools to solve real-world pain points.
+**Software Development Engineer in Test / Quality Assurance** — actively driving a quality mindset across the team, making risk, cost, and value more controllable and predictable rather than simply catching bugs after the fact. I also enjoy building tools that solve real-world pain points.
 
 ---
 
@@ -9,7 +9,6 @@
 [![Tools](https://go-skill-icons.vercel.app/api/icons?i=python,javascript,bash,pytest,playwright,selenium,flask,postman)](https://github.com/LelouchFR/skill-icons)
 
 [![Tools](https://go-skill-icons.vercel.app/api/icons?i=docker,githubactions,jenkins,git,postgresql,mysql,redis,grafana)](https://github.com/LelouchFR/skill-icons)
-
 
 ---
 
