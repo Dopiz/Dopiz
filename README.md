@@ -17,7 +17,7 @@
 
 <img src="assets/shortflow.png" width="72" align="left"/>
 
-#### [ShortFlow](https://chromewebstore.google.com/detail/shortflow/phoogkoiembcdfhemijdihjjckjnpgio)
+#### [ShortFlow](https://www.shortflow.cc/)
 
 [![rating](https://img.shields.io/chrome-web-store/rating/phoogkoiembcdfhemijdihjjckjnpgio?style=flat&label=rating)](https://chromewebstore.google.com/detail/shortflow/phoogkoiembcdfhemijdihjjckjnpgio)
 
@@ -29,15 +29,15 @@
 
 <img src="assets/threads-auto-reveal.png" width="72" align="left"/>
 
-#### [Threads Auto Reveal](https://chromewebstore.google.com/detail/threads-auto-reveal/ehcnpebbpcajfboepnlkmibfojccokdf)
+#### [Threads Controls](https://chromewebstore.google.com/detail/threads-controls/ehcnpebbpcajfboepnlkmibfojccokdf)
 
-[![rating](https://img.shields.io/chrome-web-store/rating/ehcnpebbpcajfboepnlkmibfojccokdf?style=flat&label=rating)](https://chromewebstore.google.com/detail/threads-auto-reveal/ehcnpebbpcajfboepnlkmibfojccokdf)
+[![rating](https://img.shields.io/chrome-web-store/rating/ehcnpebbpcajfboepnlkmibfojccokdf?style=flat&label=rating)](https://chromewebstore.google.com/detail/threads-controls/ehcnpebbpcajfboepnlkmibfojccokdf)
 
 <br clear="left"/>
 
 - Auto-reveals hidden spoilers — text, images, and videos — on Threads
-- Read posts without manually uncovering anything
-- Adds native video controls & highlights previously hidden text
+- Adds native video controls to Threads, Instagram, and Facebook
+- Customizable feature toggles and highlighting for previously hidden text
 
 <img src="assets/bookmark.png" width="72" align="left"/>
 
@@ -51,6 +51,22 @@
 - Tags, search, broken-link detection, drag-to-reorder
 - Optional AI-powered tagging & renaming with your own API key
 - No account, no subscription, fully local
+
+#### [Bulk Chat Cleaner](https://github.com/Dopiz/bulk-chat-cleaner)
+
+[![rating](https://img.shields.io/chrome-web-store/rating/hijelhfghcnlpnpnbijkaojgnljpdhkk?style=flat&label=rating)](https://chromewebstore.google.com/detail/bulk-chat-cleaner/hijelhfghcnlpnpnbijkaojgnljpdhkk)
+
+- Batch-select and delete conversations directly from the sidebars of Claude, ChatGPT, and Gemini
+- Native-style inline controls with live deletion progress
+- Fully local, multilingual, and free of analytics or external servers
+
+#### [Bloomin8 Desktop](https://github.com/Dopiz/custom-bloomin8-canvas-desktop)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github)](https://github.com/Dopiz/custom-bloomin8-canvas-desktop)
+
+- Native macOS app for controlling Bloomin8 colour e-ink Canvases directly over LAN
+- Push photos and widgets, manage galleries, and schedule recurring refreshes
+- No cloud, account, or sign-in required
 
 
 <img src="assets/SeichiCam.png" width="72" align="left"/>
@@ -72,3 +88,4 @@
 
 - 📧 **Email** — [dopiz.liu@gmail.com](mailto:dopiz.liu@gmail.com)
 - 💼 **LinkedIn** — [linkedin.com/in/dopiz](https://www.linkedin.com/in/dopiz)
+- ✍️ **Medium** — [medium.com/@dopizz](https://medium.com/@dopizz)
