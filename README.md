@@ -27,7 +27,7 @@
 - Click, type, scrape data, fire HTTP requests, trigger keyboard shortcuts
 - Local-first — your data stays in the browser
 
-<img src="assets/threads-auto-reveal.png" width="72" align="left"/>
+<img src="assets/threads-controls.png" width="72" align="left"/>
 
 #### [Threads Controls](https://chromewebstore.google.com/detail/threads-controls/ehcnpebbpcajfboepnlkmibfojccokdf)
 
@@ -52,17 +52,25 @@
 - Optional AI-powered tagging & renaming with your own API key
 - No account, no subscription, fully local
 
+<img src="assets/bulk-chat-cleaner.png" width="72" align="left"/>
+
 #### [Bulk Chat Cleaner](https://github.com/Dopiz/bulk-chat-cleaner)
 
 [![rating](https://img.shields.io/chrome-web-store/rating/hijelhfghcnlpnpnbijkaojgnljpdhkk?style=flat&label=rating)](https://chromewebstore.google.com/detail/bulk-chat-cleaner/hijelhfghcnlpnpnbijkaojgnljpdhkk)
+
+<br clear="left"/>
 
 - Batch-select and delete conversations directly from the sidebars of Claude, ChatGPT, and Gemini
 - Native-style inline controls with live deletion progress
 - Fully local, multilingual, and free of analytics or external servers
 
+<img src="assets/bloomin8-desktop.png" width="72" align="left"/>
+
 #### [Bloomin8 Desktop](https://github.com/Dopiz/custom-bloomin8-canvas-desktop)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github)](https://github.com/Dopiz/custom-bloomin8-canvas-desktop)
+
+<br clear="left"/>
 
 - Native macOS app for controlling Bloomin8 colour e-ink Canvases directly over LAN
 - Push photos and widgets, manage galleries, and schedule recurring refreshes
